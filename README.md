@@ -1,4 +1,4 @@
-![Harsh Lamba](image_b4d96a5f.jpg)
+![Harsh Lamba](image_43335b10.jpg)
 ```text
 C:/Users/Admin/Desktop> nano README.md_
 
